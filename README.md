@@ -23,7 +23,7 @@ The project was developed as a hands-on Java/Spring application to practice desi
 
 ### Backend
 
-* Java 21
+* Java
 * Spring Boot
 * Spring MVC
 * Spring Data JPA
