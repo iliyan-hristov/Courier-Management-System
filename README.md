@@ -1,6 +1,6 @@
 # Courier Management System
 
-A full-stack courier management application built with Java 21 and Spring Boot for managing shipments, couriers, orders, shipment tracking, and shipping price calculation.
+A full-stack courier management application built with Java and Spring Boot for managing shipments, couriers, orders, shipment tracking, and shipping price calculation.
 
 The application follows a layered architecture and exposes RESTful endpoints for core courier-management operations. It uses Spring Data JPA and Hibernate for persistence and MySQL as the relational database, with a server-side web interface built using Thymeleaf.
 
